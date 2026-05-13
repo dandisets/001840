@@ -1,0 +1,26 @@
+# Zebrafish larval cardiac UV-light response imaging
+
+## Overview
+Widefield fluorescence microscopy recordings of larval zebrafish
+(Danio rerio) hearts expressing cmlc2:GFP, acquired in response to
+brief ultraviolet light stimuli (~1.5 s at 50 fps).
+
+## Folder structure
+```
+sub-<id>/ses-<id>/
+    sub-<id>_ses-<id>_task-uvstim_age-<dpf>_FLUO.nwb   full NWB archive
+    sub-<id>_ses-<id>_task-uvstim_age-<dpf>_FLUO.avi   raw video
+```
+
+## Filename entities
+| Entity | Meaning |
+|--------|------------------------------------------|
+| sub    | Subject ID (zero-padded)                 |
+| ses    | Session ID (zero-padded)                 |
+| task   | `uvstim` — ultraviolet light stimulus    |
+| age    | Age group (days post-fertilisation, dpf) |
+| _FLUO  | BIDS-Microscopy fluorescence suffix      |
+
+## Contact
+Mendoza Rabanal, Renzo Martin
+Stanford University
